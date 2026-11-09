@@ -1,0 +1,42 @@
+{
+  "country": "DE",
+  "keywords": "Pflege",
+  "sources": [
+    { "name": "arbeitsagentur", "found": 3 }
+  ],
+  "returned": 2,
+  "jobs": [
+    {
+      "title": "Pflege (m/w/d)",
+      "company": "Krankenhäuser Landkreis Freudenstadt",
+      "location": "Freudenstadt, BADEN_WUERTTEMBERG",
+      "country": "DE",
+      "remote": "onsite",
+      "employmentType": "full_time",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "datePosted": "2026-11-06",
+      "skills": [],
+      "url": "https://studyflix.de/jobs/angebote/495394?l=881761&utm_source=ba",
+      "source": "arbeitsagentur.de"
+    },
+    {
+      "title": "Teamleitung Pflege (m/w/d)",
+      "company": "Caritas gGmbH St. Heinrich und Kunigunde",
+      "location": "Bamberg, BAYERN",
+      "country": "DE",
+      "remote": "onsite",
+      "employmentType": "full_time",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "datePosted": "2026-10-22",
+      "skills": [],
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20639-xqalo4ht1d-S",
+      "source": "arbeitsagentur.de"
+    }
+  ]
+}
