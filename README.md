@@ -1,5 +1,7 @@
 # Job Boards MCP Server: Search 35 Job Sites in 50+ Countries from Any AI Agent
 
+[![Job Boards MCP Server MCP connector](https://glama.ai/mcp/connectors/io.github.morvanvivien/bibian-job-boards/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.morvanvivien/bibian-job-boards)
+
 > **Connect now, no code: [job-boards-mcp-server on the Apify Store](https://apify.com/bibian/job-boards-mcp-server)** &nbsp;|&nbsp; $0.002 per job returned &nbsp;|&nbsp; works in Claude, ChatGPT, Cursor, VS Code and any MCP client
 
 This is not a classic scraper you run once and export a dataset from. **job-boards-mcp-server** is a remote [MCP](https://modelcontextprotocol.io) (Model Context Protocol) server: it stays idle until an AI agent calls it, then searches **35 public job boards** at once — France Travail, Arbeitsagentur, Reed, Infoempleo, jobs.ch, EURES, Computrabajo, Bumeran, Gupy, Job Bank, Dice, Built In, MyCareersFuture, RemoteOK, Remotive and more — merges the answers into one schema and removes duplicates across boards.
@@ -154,6 +156,8 @@ The complete file is [`examples/run.py`](examples/run.py) (plain `requests`, no 
 
 **$0.002 per job returned**, so a 20-job answer costs $0.04. A search that finds nothing, fails or hits your spending limit adds nothing, and `list_job_sources` is free. The only other charge is a **$0.005 start fee** each time the server starts a session for you: your first call, then about every 100 seconds while you keep calling, or after a minute without calls. Set a maximum cost in your Apify account and the server never returns more jobs than it covers. Prices are those shown on the [Store page](https://apify.com/bibian/job-boards-mcp-server) when this guide was written; the Store page is the reference.
 
+**Prefer a flat monthly plan?** The same search is on [MCPize](https://mcpize.com/mcp/livejobsearch): 20 free searches a month, or 1,000 searches for $9 a month, with one MCPize key instead of an Apify token.
+
 ## Limits and honest notes
 
 - **Live data**, no stale cache: every call reads the boards at that moment.
@@ -175,6 +179,10 @@ Yes, same boards. If you prefer batch runs and larger volumes instead of an MCP 
 
 **Missing a board, a country or a field?**
 Open an issue in the Issues tab and say what you need.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/connectors/io.github.morvanvivien/bibian-job-boards), where you can browse its tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your own client.
 
 ## Try it
 
